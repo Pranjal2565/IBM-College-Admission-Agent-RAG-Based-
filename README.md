@@ -1,1 +1,2 @@
 # IBM-College-Admission-Agent-RAG-Based-
+IBM AI Agent for College Admission Guidance is built using IBM Cloud Services (Lite) as part of the IBM AI and Cloud Internship. This agent uses Retrieval-Augmented Generation (RAG) to provide personalized college admission advice based on user input such as academic scores, interests, location, and career goals. It helps students identify the most suitable colleges and programs, improving their decision-making during the admission process.
